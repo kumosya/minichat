@@ -1,0 +1,16 @@
+#pragma once
+
+#include "models/chat_message.h"
+#include "models/chat_session.h"
+#include "models/chat_session_view.h"
+#include "models/friend_info.h"
+#include "models/friend_request.h"
+#include "models/group_info.h"
+#include "models/group_membership.h"
+#include "models/group_switch_result.h"
+#include "models/registration_result.h"
+#include "models/social_comment.h"
+#include "models/social_post.h"
+#include "models/social_post_view.h"
+#include "models/user.h"
+#include "models/user_search_result.h"
